@@ -1,0 +1,22 @@
+{
+  "name": "profile-cards",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Animated SVG GitHub profile README built from squares.",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "verify": "node profile/verify.mjs",
+    "preview": "node profile/preview.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "6.0.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.42.0",
+    "subset-font": "2.10.0"
+  }
+}
